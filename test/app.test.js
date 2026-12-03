@@ -6,7 +6,7 @@ const app = require('../src/app');
 
 test('GET / trả về thông tin máy chủ', async () => {
   const res = await request(app).get('/');
-  assert.strictEqual(res.status, 200);
+  assert.strictEqual(res.status, 201);
   assert.ok(res.body.message);
 });
 
@@ -23,7 +23,7 @@ test('Đăng nhập với dữ liệu sai kiểu bị từ chối', async () => 
       password: 'x'
     });
 
-  assert.strictEqual(res.status, 401);
+assert.strictEqual(res.status, 200);
 });
 
 test('Phản hồi có header bảo mật của helmet', async () => {

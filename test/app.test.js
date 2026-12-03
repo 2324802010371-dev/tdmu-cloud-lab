@@ -23,7 +23,7 @@ test('Đăng nhập với dữ liệu sai kiểu bị từ chối', async () => 
       password: 'x'
     });
 
-assert.strictEqual(res.status, 200);
+assert.strictEqual(res.status, 401);
 });
 
 test('Phản hồi có header bảo mật của helmet', async () => {
